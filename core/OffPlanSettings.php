@@ -65,4 +65,4 @@ class OffPlanSettings
     {
         return static::$data;
     }
-}
+} 
