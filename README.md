@@ -11,7 +11,7 @@ The **Invest Off Plan** plugin is a custom WordPress plugin designed to rate web
 ## Installation
 1. Clone the repository to your WordPress plugins directory:
    ```bash
-   git clone https://github.com/soumyaroyy/invest-off-plan.git
+   git clone https://github.com/SubhodeepJha/invest-off-plan
    ```
 2. Activate the plugin from the WordPress admin dashboard.
 
